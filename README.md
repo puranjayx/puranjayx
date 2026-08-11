@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Puranjay 👋
 
-<!--
-**puranjayx/puranjayx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 B.Tech Computer Science Student
 
-Here are some ideas to get you started:
+🚀 Passionate about C, C++, Data Structures & Algorithms, and Full-Stack Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+- Advanced DSA
+- Object-Oriented Programming (OOP)
+- Cloud Computing
+- Modern Web Development
+
+🛠️ Tech Stack
+- C
+- C++
+- HTML
+- CSS
+- Tailwind CSS
+- Git & GitHub
+
+📈 What I do
+- Solve DSA problems regularly
+- Build responsive web applications
+- Create interactive UI/UX experiences
+
+📫 Connect with me
+- GitHub: https://github.com/puranjayx
+- LinkedIn: https://www.linkedin.com/in/puranjay-pawan-gupta-b5b824334/
+
+⚡ Fun Fact
+I can spend hours debugging a program and still enjoy every minute of it.
