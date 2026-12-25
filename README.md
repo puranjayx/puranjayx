@@ -8,7 +8,7 @@
 - Advanced DSA
 - Object-Oriented Programming (OOP)
 - Cloud Computing
-- Modern Web Development
+- AI-ASSISTED Full Stack Web Development
 
 🛠️ Tech Stack
 - C
